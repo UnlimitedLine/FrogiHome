@@ -93,6 +93,10 @@ After installing, scan the code displayed on your TV with your phone and enter y
 | فيلم السهرة · Movie night | — | — | ✅ |
 | اختصارات التصنيفات في الشريط العلوي · Category shortcuts | — | — | ✅ |
 | شاشة توقف سينمائية · Cinematic screensaver | — | — | ✅ |
+| النافذة المصغّرة أثناء التصفح · Mini player while browsing ¹ | — | — | ✅ |
+| متابعة المشاهدة على الجوال · Continue on your phone ¹ | — | — | ✅ |
+
+¹ متاحة حاليًا على أندرويد تي في. · Currently available on Android TV.
 
 الاشتراك سنوي ومرتبط بحسابك لا بالشاشة، فباقتك وساعاتك تنتقل معك إلى أي شاشة.
 
@@ -116,6 +120,10 @@ Plans are yearly and tied to your account, not the TV: your plan and hours follo
 
   Match alerts: goals and kick-offs, with a jump straight to the channel showing the match.
 
+- **البحث عن القناة الناقلة:** اختر المباراة ليبحث التطبيق عن القنوات التي تنقلها ضمن قنوات اشتراكك.
+
+  Channel finder: pick a match and the app looks for the channels showing it among those in your subscription.
+
 - **ترجمة تلقائية** للأفلام والمسلسلات.
 
   Automatic subtitles for movies and series.
@@ -124,9 +132,27 @@ Plans are yearly and tied to your account, not the TV: your plan and hours follo
 
   Pick up where you left off, on any of your devices.
 
+- **الدخول برابط M3U** أو ببيانات Xtream Codes، وترسلها إلى الشاشة من جوالك.
+
+  Sign in with an M3U link or Xtream Codes, sent to the TV from your phone.
+
 - **تحكّم من جوالك واستمتع بمميزات حصرية** عند ربط تطبيق [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) المجاني بمشغّل FROGI STREAM.
 
   Control your TV from your phone and unlock exclusive features by pairing the free [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) app with FROGI STREAM.
+
+### جديد على أندرويد تي في · New on Android TV
+
+- **النافذة المصغّرة:** صغّر ما تشاهده وواصل التصفح، ثم أعده إلى ملء الشاشة متى شئت.
+
+  Mini player: shrink what you are watching, keep browsing, and return to full screen whenever you like.
+
+- **من الشاشة إلى الجوال وبالعكس:** أكمل المشاهدة على جوالك عبر [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote)، ثم أعد الفيديو إلى الشاشة من حيث وصلت.
+
+  From TV to phone and back: continue on your phone with [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote), then return the video to the TV where you left off.
+
+- **فلتر الصورة FPV:** صورة أنقى وأكثر وضوحًا للأفلام والمسلسلات حتى دقة 1080، ويمكن إيقافه بزر داخل المشغّل.
+
+  FPV picture filter: a cleaner, clearer picture for movies and series up to 1080p, with an on/off button in the player.
 
 ## ملاحظة · Note
 
