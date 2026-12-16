@@ -78,7 +78,7 @@ After installing, scan the code displayed on your TV with your phone and enter y
 | | مجاني · Free | بريميوم · Premium | ألترا · Ultra |
 |---|:---:|:---:|:---:|
 | **السعر · Price** | **مجاني · Free** | **79 ريال / سنة · SAR 79 / year** | **129 ريال / سنة · SAR 129 / year** |
-| ساعات المشاهدة · Viewing hours | 12 ساعة شهريًا · 12 h / month | 72 ساعة شهريًا · 72 h / month | بلا حدود · Unlimited |
+| ساعات المشاهدة · Viewing hours | 72 ساعة شهريًا · 72 h / month | بلا حدود · Unlimited | بلا حدود · Unlimited |
 | الأجهزة · Devices | 1 | 2 | 3 |
 | المشاهدة في الوقت نفسه · Streams at once | 1 | 1 | 2 |
 | أفلام ومسلسلات وقنوات مباشرة · Movies, series, live TV | ✅ | ✅ | ✅ |
@@ -95,6 +95,7 @@ After installing, scan the code displayed on your TV with your phone and enter y
 | شاشة توقف سينمائية · Cinematic screensaver | — | — | ✅ |
 | النافذة المصغّرة أثناء التصفح · Mini player while browsing ¹ | — | — | ✅ |
 | متابعة المشاهدة على الجوال · Continue on your phone ¹ | — | — | ✅ |
+| محسّن جودة الصورة FPV · FPV picture enhancer ¹ | — | — | ✅ |
 
 ¹ متاحة حاليًا على أندرويد تي في. · Currently available on Android TV.
 
