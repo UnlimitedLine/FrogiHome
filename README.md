@@ -91,7 +91,7 @@ After installing, scan the code displayed on your TV with your phone and enter y
 | الأعلى تقييمًا · Top rated rows | — | — | ✅ |
 | المكتبة الذكية: صور وقصص بالعربية · Smart library: artwork and Arabic stories | — | — | ✅ |
 | فيلم السهرة · Movie night | — | — | ✅ |
-| اختصارات التصنيفات في الشريط العلوي · Category shortcuts | — | — | ✅ |
+| اختصارات التصنيفات في الشريط العلوي · Category shortcuts | — | ✅ | ✅ |
 | شاشة توقف سينمائية · Cinematic screensaver | — | — | ✅ |
 | النافذة المصغّرة أثناء التصفح · Mini player while browsing ¹ | — | — | ✅ |
 | متابعة المشاهدة على الجوال · Continue on your phone ¹ | — | — | ✅ |
