@@ -1,9 +1,9 @@
 
 <p align="center">
-  <img src="docs/icon.png" width="128" alt="FROGI STREAM">
+  <img src="docs/icon.png" width="128" alt="FROGI HOME">
 </p>
 
-<h1 align="center">FROGI STREAM</h1>
+<h1 align="center">FROGI HOME</h1>
 
 <p align="center">
   مشغّل أنيق لشاشتك: أفلام ومسلسلات وقنوات مباشرة من اشتراكك.<br>
@@ -23,8 +23,8 @@
 
 ---
 
-> 📱 **لأفضل تجربة، ثبّت تطبيق [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) المجاني على جوالك، واستمتع بمميزات حصرية عند ربطه بمشغّل FROGI STREAM.**<br>
-> **For the best experience, install the free [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) app on your phone and unlock exclusive features when paired with FROGI STREAM.**
+> 📱 **لأفضل تجربة، ثبّت تطبيق [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect) المجاني على جوالك، واستمتع بمميزات حصرية عند ربطه بمشغّل FROGI HOME.**<br>
+> **For the best experience, install the free [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect) app on your phone and unlock exclusive features when paired with FROGI HOME.**
 
 ## 🎁 عرض الإطلاق · Launch offer
 
@@ -41,8 +41,8 @@ Create your account in the app and enjoy 3 months of Ultra membership for free.
 
 | | الجهاز · Device | الملف · File |
 |---|---|---|
-| 📺 | أندرويد تي في، جوجل تي في، TCL · Android TV, Google TV, TCL | **[frogi-stream.apk](https://unlimitedline.github.io/frogi-site/frogi-stream.apk)** |
-| 🖥️ | إل جي webOS · LG webOS | **[FrogiStream-LG.ipk](https://github.com/UnlimitedLine/FrogiStream/releases/latest/download/FrogiStream-LG.ipk)** |
+| 📺 | أندرويد تي في، جوجل تي في، TCL · Android TV, Google TV, TCL | **[frogi-home.apk](https://unlimitedline.github.io/frogi-site/frogi-home.apk)** |
+| 🖥️ | إل جي webOS · LG webOS | **[FrogiHome-LG.ipk](https://github.com/UnlimitedLine/FrogiHome/releases/latest/download/FrogiHome-LG.ipk)** |
 
 الإصدار الحالي: **1.0** · Current version: **1.0**
 
@@ -137,9 +137,9 @@ Plans are yearly and tied to your account, not the TV: your plan and hours follo
 
   Sign in with an M3U link or Xtream Codes, sent to the TV from your phone.
 
-- **تحكّم من جوالك واستمتع بمميزات حصرية** عند ربط تطبيق [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) المجاني بمشغّل FROGI STREAM.
+- **تحكّم من جوالك واستمتع بمميزات حصرية** عند ربط تطبيق [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect) المجاني بمشغّل FROGI HOME.
 
-  Control your TV from your phone and unlock exclusive features by pairing the free [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote) app with FROGI STREAM.
+  Control your TV from your phone and unlock exclusive features by pairing the free [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect) app with FROGI HOME.
 
 ### جديد على أندرويد تي في · New on Android TV
 
@@ -147,9 +147,9 @@ Plans are yearly and tied to your account, not the TV: your plan and hours follo
 
   Mini player: shrink what you are watching, keep browsing, and return to full screen whenever you like.
 
-- **من الشاشة إلى الجوال وبالعكس:** أكمل المشاهدة على جوالك عبر [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote)، ثم أعد الفيديو إلى الشاشة من حيث وصلت.
+- **من الشاشة إلى الجوال وبالعكس:** أكمل المشاهدة على جوالك عبر [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect)، ثم أعد الفيديو إلى الشاشة من حيث وصلت.
 
-  From TV to phone and back: continue on your phone with [FROGI Remote](https://github.com/UnlimitedLine/FrogiRemote), then return the video to the TV where you left off.
+  From TV to phone and back: continue on your phone with [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect), then return the video to the TV where you left off.
 
 - **فلتر الصورة FPV:** صورة أنقى وأكثر وضوحًا للأفلام والمسلسلات حتى دقة 1080، ويمكن إيقافه بزر داخل المشغّل.
 
@@ -157,9 +157,9 @@ Plans are yearly and tied to your account, not the TV: your plan and hours follo
 
 ## ملاحظة · Note
 
-FROGI STREAM مشغّل فقط، ولا يقدّم أي محتوى. تحتاج إلى اشتراك خاص بك لدى مزوّد خدمة. الباقات أعلاه لمزايا التطبيق، لا للمحتوى.
+FROGI HOME مشغّل فقط، ولا يقدّم أي محتوى. تحتاج إلى اشتراك خاص بك لدى مزوّد خدمة. الباقات أعلاه لمزايا التطبيق، لا للمحتوى.
 
-FROGI STREAM is a player only and provides no content. You need your own subscription from a service provider. The plans above are for the app's features, not for content.
+FROGI HOME is a player only and provides no content. You need your own subscription from a service provider. The plans above are for the app's features, not for content.
 
 ## الخصوصية · Privacy
 
