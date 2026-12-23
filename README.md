@@ -23,8 +23,8 @@
 
 ---
 
-> 📱 **لأفضل تجربة، ثبّت تطبيق [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect) المجاني على جوالك، واستمتع بمميزات حصرية عند ربطه بمشغّل FROGI HOME.**<br>
-> **For the best experience, install the free [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect) app on your phone and unlock exclusive features when paired with FROGI HOME.**
+> 📱 **لأفضل تجربة، ثبّت تطبيق [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect) المجاني على جوالك، واستمتع بمميزات حصرية عند ربطه بمشغّل FROGI HOME.**<br>
+> **For the best experience, install the free [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect) app on your phone and unlock exclusive features when paired with FROGI HOME.**
 
 ## 🎁 عرض الإطلاق · Launch offer
 
@@ -137,9 +137,9 @@ Plans are yearly and tied to your account, not the TV: your plan and hours follo
 
   Sign in with an M3U link or Xtream Codes, sent to the TV from your phone.
 
-- **تحكّم من جوالك واستمتع بمميزات حصرية** عند ربط تطبيق [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect) المجاني بمشغّل FROGI HOME.
+- **تحكّم من جوالك واستمتع بمميزات حصرية** عند ربط تطبيق [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect) المجاني بمشغّل FROGI HOME.
 
-  Control your TV from your phone and unlock exclusive features by pairing the free [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect) app with FROGI HOME.
+  Control your TV from your phone and unlock exclusive features by pairing the free [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect) app with FROGI HOME.
 
 ### جديد على أندرويد تي في · New on Android TV
 
@@ -147,9 +147,9 @@ Plans are yearly and tied to your account, not the TV: your plan and hours follo
 
   Mini player: shrink what you are watching, keep browsing, and return to full screen whenever you like.
 
-- **من الشاشة إلى الجوال وبالعكس:** أكمل المشاهدة على جوالك عبر [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect)، ثم أعد الفيديو إلى الشاشة من حيث وصلت.
+- **من الشاشة إلى الجوال وبالعكس:** أكمل المشاهدة على جوالك عبر [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect)، ثم أعد الفيديو إلى الشاشة من حيث وصلت.
 
-  From TV to phone and back: continue on your phone with [FROGI Connect](https://github.com/UnlimitedLine/FrogiConnect), then return the video to the TV where you left off.
+  From TV to phone and back: continue on your phone with [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect), then return the video to the TV where you left off.
 
 - **فلتر الصورة FPV:** صورة أنقى وأكثر وضوحًا للأفلام والمسلسلات حتى دقة 1080، ويمكن إيقافه بزر داخل المشغّل.
 
