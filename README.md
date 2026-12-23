@@ -75,32 +75,32 @@ After installing, scan the code displayed on your TV with your phone and enter y
 
 ## الباقات · Plans
 
-| | مجاني · Free | بريميوم · Premium | ألترا · Ultra |
-|---|:---:|:---:|:---:|
-| **السعر · Price** | **مجاني · Free** | **79 ريال / سنة · SAR 79 / year** | **129 ريال / سنة · SAR 129 / year** |
-| ساعات المشاهدة · Viewing hours | 72 ساعة شهريًا · 72 h / month | بلا حدود · Unlimited | بلا حدود · Unlimited |
-| الأجهزة · Devices | 1 | 2 | 3 |
-| المشاهدة في الوقت نفسه · Streams at once | 1 | 1 | 2 |
-| أفلام ومسلسلات وقنوات مباشرة · Movies, series, live TV | ✅ | ✅ | ✅ |
-| ترجمة تلقائية · Auto subtitles | — | ✅ | ✅ |
-| المفضلة · Favorites | — | ✅ | ✅ |
-| متابعة المشاهدة من حيث توقفت · Continue watching | — | ✅ | ✅ |
-| مختارات لك · Picked for you | — | ✅ | ✅ |
-| مزامنة بين أجهزتك · Sync across your devices | — | ✅ | ✅ |
-| تنبيهات المباريات والأهداف والنتائج · Match, goal and result alerts | — | — | ✅ |
-| الأعلى تقييمًا · Top rated rows | — | — | ✅ |
-| المكتبة الذكية: صور وقصص بالعربية · Smart library: artwork and Arabic stories | — | — | ✅ |
-| فيلم السهرة · Movie night | — | — | ✅ |
-| اختصارات التصنيفات في الشريط العلوي · Category shortcuts | — | ✅ | ✅ |
-| شاشة توقف سينمائية · Cinematic screensaver | — | — | ✅ |
-| FROGI Air: صغّر الفيديو وانقله بين الشاشة والجوالات · Shrink the video and move it between the TV and phones ¹ | — | — | ✅ |
-| محسّن جودة الصورة FPV · FPV picture enhancer ¹ | — | — | ✅ |
+| | مجاني · Free | ألترا · Ultra |
+|---|:---:|:---:|
+| **السعر · Price** | **مجاني · Free** | **15 ريال / شهر · $3.99 / month** |
+| ساعات المشاهدة · Viewing hours | 72 ساعة شهريًا · 72 h / month | بلا حدود · Unlimited |
+| الأجهزة · Devices | 1 | 3 |
+| المشاهدة في الوقت نفسه · Streams at once | 1 | 2 |
+| أفلام ومسلسلات وقنوات مباشرة · Movies, series, live TV | ✅ | ✅ |
+| ترجمة تلقائية · Auto subtitles | — | ✅ |
+| المفضلة · Favorites | — | ✅ |
+| متابعة المشاهدة من حيث توقفت · Continue watching | — | ✅ |
+| مختارات لك · Picked for you | — | ✅ |
+| مزامنة بين أجهزتك · Sync across your devices | — | ✅ |
+| تنبيهات المباريات والأهداف والنتائج · Match, goal and result alerts | — | ✅ |
+| الأعلى تقييمًا · Top rated rows | — | ✅ |
+| المكتبة الذكية: صور وقصص بالعربية · Smart library: artwork and Arabic stories | — | ✅ |
+| فيلم السهرة · Movie night | — | ✅ |
+| اختصارات التصنيفات في الشريط العلوي · Category shortcuts | — | ✅ |
+| شاشة توقف سينمائية · Cinematic screensaver | — | ✅ |
+| FROGI Air: صغّر الفيديو وانقله بين الشاشة والجوالات · Shrink the video and move it between the TV and phones ¹ | — | ✅ |
+| محسّن جودة الصورة FPV · FPV picture enhancer ¹ | — | ✅ |
 
 ¹ متاحة حاليًا على أندرويد تي في. · Currently available on Android TV.
 
-الاشتراك سنوي ومرتبط بحسابك لا بالشاشة، فباقتك وساعاتك تنتقل معك إلى أي شاشة.
+الاشتراك شهري ومرتبط بحسابك لا بالشاشة، فباقتك وساعاتك تنتقل معك إلى أي شاشة.
 
-Plans are yearly and tied to your account, not the TV: your plan and hours follow you to any screen.
+Plans are monthly and tied to your account, not the TV: your plan and hours follow you to any screen.
 
 ## المميزات · Features
 
