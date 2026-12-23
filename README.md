@@ -93,7 +93,7 @@ After installing, scan the code displayed on your TV with your phone and enter y
 | فيلم السهرة · Movie night | — | — | ✅ |
 | اختصارات التصنيفات في الشريط العلوي · Category shortcuts | — | ✅ | ✅ |
 | شاشة توقف سينمائية · Cinematic screensaver | — | — | ✅ |
-| FROGI AIR: صغّر الفيديو وانقله بين الشاشة والجوالات · Shrink the video and move it between the TV and phones ¹ | — | — | ✅ |
+| FROGI Air: صغّر الفيديو وانقله بين الشاشة والجوالات · Shrink the video and move it between the TV and phones ¹ | — | — | ✅ |
 | محسّن جودة الصورة FPV · FPV picture enhancer ¹ | — | — | ✅ |
 
 ¹ متاحة حاليًا على أندرويد تي في. · Currently available on Android TV.
@@ -142,13 +142,13 @@ Plans are yearly and tied to your account, not the TV: your plan and hours follo
 
 ### جديد على أندرويد تي في · New on Android TV
 
-- **FROGI AIR، النافذة المصغّرة:** صغّر ما تشاهده وواصل التصفح، ثم أعده إلى ملء الشاشة متى شئت.
+- **FROGI Air، النافذة المصغّرة:** صغّر ما تشاهده وواصل التصفح، ثم أعده إلى ملء الشاشة متى شئت.
 
-  FROGI AIR, mini player: shrink what you are watching, keep browsing, and return to full screen whenever you like.
+  FROGI Air, mini player: shrink what you are watching, keep browsing, and return to full screen whenever you like.
 
-- **FROGI AIR، من الشاشة إلى الجوال وبالعكس:** أكمل المشاهدة على جوالك عبر [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect)، ثم أعد الفيديو إلى الشاشة من حيث وصلت.
+- **FROGI Air، من الشاشة إلى الجوال وبالعكس:** أكمل المشاهدة على جوالك عبر [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect)، ثم أعد الفيديو إلى الشاشة من حيث وصلت.
 
-  FROGI AIR, from TV to phone and back: continue on your phone with [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect), then return the video to the TV where you left off.
+  FROGI Air, from TV to phone and back: continue on your phone with [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect), then return the video to the TV where you left off.
 
 - **فلتر الصورة FPV:** صورة أنقى وأكثر وضوحًا للأفلام والمسلسلات حتى دقة 1080، ويمكن إيقافه بزر داخل المشغّل.
 
