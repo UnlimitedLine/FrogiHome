@@ -77,7 +77,7 @@ After installing, scan the code displayed on your TV with your phone and enter y
 
 | | مجاني · Free | ألترا · Ultra |
 |---|:---:|:---:|
-| **السعر · Price** | **مجاني · Free** | **14.99 ريال / شهر · $3.99 / month**<br>**أو 119.88 ريال / سنة · or $31.99 / year**<br>يعادل 9.99 ريال شهريًا · equals $2.67 a month |
+| **السعر · Price** | **مجاني · Free** | **14.99 ريال / شهر · $3.99 / month**<br>**أو 119.99 ريال / سنة · or $31.99 / year**<br>يعادل 9.99 ريال شهريًا · equals $2.66 a month |
 | ساعات المشاهدة · Viewing hours | 72 ساعة شهريًا · 72 h / month | بلا حدود · Unlimited |
 | الأجهزة · Devices | 2 | 3 |
 | المشاهدة في الوقت نفسه · Streams at once | 1 | 2 |
