@@ -88,6 +88,7 @@ After installing, scan the code displayed on your TV with your phone and enter y
 | متابعة المشاهدة من حيث توقفت · Continue watching | ✅ | ✅ |
 | **مختارة لك · Picked for you**<br>ترشيحات مبنية على مشاهداتك<br>Based on your viewing | — | ✅ |
 | مزامنة بين أجهزتك · Sync across your devices | ✅ | ✅ |
+| **FROGI Voice**<br>اسأل بصوتك، والشاشة تجيب وتنفّذ<br>Ask aloud, your TV answers and acts | — | ✅ |
 | **تنبيهات المباريات · Match alerts**<br>مواعيد فرقك وأهدافها لحظة بلحظة<br>Your teams’ fixtures and goals, live | — | ✅ |
 | **الأعلى تقييمًا · Top rated**<br>نخبة الأعمال في مكتبتك<br>The finest in your library | — | ✅ |
 | **المكتبة الذكية · Smart library**<br>مكتبتك كما لم تشاهدها من قبل<br>Your library as you’ve never seen it | — | ✅ |
