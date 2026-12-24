@@ -77,8 +77,8 @@ After installing, scan the code displayed on your TV with your phone and enter y
 
 | | مجاني · Free | ألترا · Ultra |
 |---|:---:|:---:|
-| **السعر · Price** | **مجاني · Free** | **14.99 ريال / شهر · $3.99 / month**<br>**أو 119.99 ريال / سنة · or $31.99 / year**<br>يعادل 9.99 ريال شهريًا · equals $2.66 a month |
-| ساعات المشاهدة · Viewing hours | 72 ساعة شهريًا · 72 h / month | بلا حدود · Unlimited |
+| **السعر · Price** | **مجاني · Free** | **⁧14.99 ريال / شهر⁩**<br>**⁧أو 119.99 ريال / سنة⁩**<br>⁧يعادل 9.99 ريال شهريًا⁩<br><br>**$3.99 / month**<br>**or $31.99 / year**<br>equals $2.66 a month |
+| ساعات المشاهدة · Viewing hours | ⁧72 ساعة شهريًا⁩<br>72 h / month | بلا حدود · Unlimited |
 | الأجهزة · Devices | 2 | 3 |
 | المشاهدة في الوقت نفسه · Streams at once | 1 | 2 |
 | أفلام ومسلسلات وقنوات مباشرة · Movies, series, live TV | ✅ | ✅ |
@@ -88,6 +88,7 @@ After installing, scan the code displayed on your TV with your phone and enter y
 | متابعة المشاهدة من حيث توقفت · Continue watching | ✅ | ✅ |
 | **مختارة لك · Picked for you**<br>ترشيحات مبنية على مشاهداتك<br>Based on your viewing | — | ✅ |
 | مزامنة بين أجهزتك · Sync across your devices | ✅ | ✅ |
+| **FROGI Voice**<br>اسأل بصوتك، والشاشة تجيب وتنفّذ<br>Ask aloud, your TV answers and acts | — | ✅ |
 | **تنبيهات المباريات · Match alerts**<br>مواعيد فرقك وأهدافها لحظة بلحظة<br>Your teams’ fixtures and goals, live | — | ✅ |
 | **الأعلى تقييمًا · Top rated**<br>نخبة الأعمال في مكتبتك<br>The finest in your library | — | ✅ |
 | **المكتبة الذكية · Smart library**<br>مكتبتك كما لم تشاهدها من قبل<br>Your library as you’ve never seen it | — | ✅ |
