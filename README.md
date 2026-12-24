@@ -86,17 +86,17 @@ After installing, scan the code displayed on your TV with your phone and enter y
 | ترجمة تلقائية · Auto subtitles | ✅ | ✅ |
 | المفضلة · Favorites | ✅ | ✅ |
 | متابعة المشاهدة من حيث توقفت · Continue watching | ✅ | ✅ |
-| مختارات لك · Picked for you | — | ✅ |
+| **مختارة لك · Picked for you**<br>ترشيحات مبنية على مشاهداتك<br>Based on your viewing | — | ✅ |
 | مزامنة بين أجهزتك · Sync across your devices | ✅ | ✅ |
-| تنبيهات المباريات والأهداف والنتائج · Match, goal and result alerts | — | ✅ |
-| الأعلى تقييمًا · Top rated rows | — | ✅ |
-| المكتبة الذكية: صور وقصص بالعربية · Smart library: artwork and Arabic stories | — | ✅ |
-| فيلم السهرة · Movie night | — | ✅ |
-| اختصارات التصنيفات في الشريط العلوي · Category shortcuts | ✅ | ✅ |
-| خلفية ديناميكية · Dynamic background | — | ✅ |
-| شاشة توقف سينمائية · Cinematic screensaver | — | ✅ |
-| FROGI Air: صغّر الفيديو وانقله بين الشاشة والجوالات · Shrink the video and move it between the TV and phones ¹ | — | ✅ |
-| محسّن جودة الصورة FPV · FPV picture enhancer ¹ | — | ✅ |
+| **تنبيهات المباريات · Match alerts**<br>مواعيد فرقك وأهدافها لحظة بلحظة<br>Your teams’ fixtures and goals, live | — | ✅ |
+| **الأعلى تقييمًا · Top rated**<br>نخبة الأعمال في مكتبتك<br>The finest in your library | — | ✅ |
+| **المكتبة الذكية · Smart library**<br>مكتبتك كما لم تشاهدها من قبل<br>Your library as you’ve never seen it | — | ✅ |
+| **فيلم السهرة · Movie Night**<br>نختار لك فيلم السهرة على ذوقنا<br>Tonight’s film, picked to our taste | — | ✅ |
+| اختصارات التبويبات · Tab shortcuts | ✅ | ✅ |
+| **خلفية ديناميكية · Dynamic background**<br>أمواج ضوئية متفاعلة<br>Interactive waves of light | — | ✅ |
+| **شاشة توقف خاصة · Screensaver**<br>لوحات فنية مع الساعة<br>Curated art and a clock | — | ✅ |
+| **FROGI Air ¹**<br>شاشة مصغّرة تنقلها إلى جوالك، ومن جوال إلى جوال<br>Mini screen, TV to phone, phone to phone | — | ✅ |
+| **FPV (FROGI Pure Vision) ¹**<br>صورة أوضح وألوان أنقى<br>Clearer picture, purer colors | — | ✅ |
 
 ¹ متاحة حاليًا على أندرويد تي في. · Currently available on Android TV.
 
@@ -152,9 +152,9 @@ Plans are monthly or yearly and tied to your account, not the TV: your plan and 
 
   FROGI Air, from TV to phone and back: continue on your phone with [FROGI CONNECT](https://github.com/UnlimitedLine/FrogiConnect), then return the video to the TV where you left off.
 
-- **فلتر الصورة FPV:** صورة أنقى وأكثر وضوحًا للأفلام والمسلسلات حتى دقة 1080، ويمكن إيقافه بزر داخل المشغّل.
+- **FPV (FROGI Pure Vision):** صورة أنقى وأكثر وضوحًا للأفلام والمسلسلات حتى دقة 1080، ويمكن إيقافه بزر داخل المشغّل.
 
-  FPV picture filter: a cleaner, clearer picture for movies and series up to 1080p, with an on/off button in the player.
+  FPV (FROGI Pure Vision): a cleaner, clearer picture for movies and series up to 1080p, with an on/off button in the player.
 
 ## ملاحظة · Note
 
